@@ -23,10 +23,12 @@ Name | Type | Description | Notes
 **pyspark_code** | **str** |  | [optional] 
 **python_extensions** | **str** |  | [optional] 
 **stack_type** | **str** |  | [optional] 
+**organization_id** | **str** |  | [optional] 
 **generated_at** | **datetime** |  | [optional] 
 **tool_ids** | **List[str]** |  | [optional] 
 **created_at** | **datetime** |  | [optional] 
 **updated_at** | **datetime** |  | [optional] 
+**pipeline_yaml** | **str** |  | [optional] 
 
 ## Example
 

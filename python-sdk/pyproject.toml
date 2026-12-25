@@ -1,12 +1,13 @@
 [project]
 name = "webrobot"
-version = "1.0.0"
-description = "OpenAPI"
+version = "2.0.0"
+description = "WebRobot API"
 authors = [
-  {name = "OpenAPI Generator Community",email = "team@openapitools.org"},
+  {name = "WebRobot",email = "ceo@webrobot.eu"},
 ]
+license = { text = "Proprietary" }
 readme = "README.md"
-keywords = ["OpenAPI", "OpenAPI-Generator", "OpenAPI"]
+keywords = ["OpenAPI", "OpenAPI-Generator", "WebRobot API"]
 requires-python = ">=3.9"
 
 dependencies = [
@@ -17,7 +18,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/GIT_USER_ID/GIT_REPO_ID"
+Repository = "https://github.com/WebRobot-Ltd/webrobot-python-sdk"
 
 [tool.poetry]
 requires-poetry = ">=2.0"

@@ -11,9 +11,11 @@ Name | Type | Description | Notes
 **ApiKey** | Pointer to **string** |  | [optional] 
 **ApiSecret** | Pointer to **string** |  | [optional] 
 **OrganizationId** | Pointer to **string** |  | [optional] 
+**EndCustomerId** | Pointer to **string** |  | [optional] 
 **ProjectId** | Pointer to **string** |  | [optional] 
 **Region** | Pointer to **string** |  | [optional] 
 **Endpoint** | Pointer to **string** |  | [optional] 
+**Model** | Pointer to **string** |  | [optional] 
 **AccessKeyId** | Pointer to **string** |  | [optional] 
 **SecretAccessKey** | Pointer to **string** |  | [optional] 
 **SessionToken** | Pointer to **string** |  | [optional] 
@@ -61,6 +63,7 @@ Name | Type | Description | Notes
 **GoogleSearchEngineId** | Pointer to **string** |  | [optional] 
 **BingSearchApiKey** | Pointer to **string** |  | [optional] 
 **Enabled** | Pointer to **bool** |  | [optional] 
+**ProviderEnum** | Pointer to **string** |  | [optional] 
 
 ## Methods
 
@@ -256,6 +259,31 @@ SetOrganizationId sets OrganizationId field to given value.
 
 HasOrganizationId returns a boolean if a field has been set.
 
+### GetEndCustomerId
+
+`func (o *CloudCredential) GetEndCustomerId() string`
+
+GetEndCustomerId returns the EndCustomerId field if non-nil, zero value otherwise.
+
+### GetEndCustomerIdOk
+
+`func (o *CloudCredential) GetEndCustomerIdOk() (*string, bool)`
+
+GetEndCustomerIdOk returns a tuple with the EndCustomerId field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetEndCustomerId
+
+`func (o *CloudCredential) SetEndCustomerId(v string)`
+
+SetEndCustomerId sets EndCustomerId field to given value.
+
+### HasEndCustomerId
+
+`func (o *CloudCredential) HasEndCustomerId() bool`
+
+HasEndCustomerId returns a boolean if a field has been set.
+
 ### GetProjectId
 
 `func (o *CloudCredential) GetProjectId() string`
@@ -330,6 +358,31 @@ SetEndpoint sets Endpoint field to given value.
 `func (o *CloudCredential) HasEndpoint() bool`
 
 HasEndpoint returns a boolean if a field has been set.
+
+### GetModel
+
+`func (o *CloudCredential) GetModel() string`
+
+GetModel returns the Model field if non-nil, zero value otherwise.
+
+### GetModelOk
+
+`func (o *CloudCredential) GetModelOk() (*string, bool)`
+
+GetModelOk returns a tuple with the Model field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetModel
+
+`func (o *CloudCredential) SetModel(v string)`
+
+SetModel sets Model field to given value.
+
+### HasModel
+
+`func (o *CloudCredential) HasModel() bool`
+
+HasModel returns a boolean if a field has been set.
 
 ### GetAccessKeyId
 
@@ -1505,6 +1558,31 @@ SetEnabled sets Enabled field to given value.
 `func (o *CloudCredential) HasEnabled() bool`
 
 HasEnabled returns a boolean if a field has been set.
+
+### GetProviderEnum
+
+`func (o *CloudCredential) GetProviderEnum() string`
+
+GetProviderEnum returns the ProviderEnum field if non-nil, zero value otherwise.
+
+### GetProviderEnumOk
+
+`func (o *CloudCredential) GetProviderEnumOk() (*string, bool)`
+
+GetProviderEnumOk returns a tuple with the ProviderEnum field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetProviderEnum
+
+`func (o *CloudCredential) SetProviderEnum(v string)`
+
+SetProviderEnum sets ProviderEnum field to given value.
+
+### HasProviderEnum
+
+`func (o *CloudCredential) HasProviderEnum() bool`
+
+HasProviderEnum returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -9,12 +9,17 @@ Name | Type | Description | Notes
 **Version** | Pointer to **string** |  | [optional] 
 **Description** | Pointer to **string** |  | [optional] 
 **OrganizationId** | Pointer to **string** |  | [optional] 
+**EndCustomerId** | Pointer to **string** |  | [optional] 
 **Enabled** | Pointer to **bool** |  | [optional] 
 **Spec** | Pointer to **string** |  | [optional] 
 **SpecYaml** | Pointer to **string** |  | [optional] 
 **CreatedAt** | Pointer to **time.Time** |  | [optional] 
 **UpdatedAt** | Pointer to **time.Time** |  | [optional] 
 **CreatedById** | Pointer to **int32** |  | [optional] 
+**OwnerUserId** | Pointer to **string** |  | [optional] 
+**Locked** | Pointer to **bool** |  | [optional] 
+**SourceListingId** | Pointer to **int32** |  | [optional] 
+**Surface** | Pointer to **string** |  | [optional] 
 
 ## Methods
 
@@ -159,6 +164,31 @@ SetOrganizationId sets OrganizationId field to given value.
 `func (o *AgenticProfile) HasOrganizationId() bool`
 
 HasOrganizationId returns a boolean if a field has been set.
+
+### GetEndCustomerId
+
+`func (o *AgenticProfile) GetEndCustomerId() string`
+
+GetEndCustomerId returns the EndCustomerId field if non-nil, zero value otherwise.
+
+### GetEndCustomerIdOk
+
+`func (o *AgenticProfile) GetEndCustomerIdOk() (*string, bool)`
+
+GetEndCustomerIdOk returns a tuple with the EndCustomerId field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetEndCustomerId
+
+`func (o *AgenticProfile) SetEndCustomerId(v string)`
+
+SetEndCustomerId sets EndCustomerId field to given value.
+
+### HasEndCustomerId
+
+`func (o *AgenticProfile) HasEndCustomerId() bool`
+
+HasEndCustomerId returns a boolean if a field has been set.
 
 ### GetEnabled
 
@@ -309,6 +339,106 @@ SetCreatedById sets CreatedById field to given value.
 `func (o *AgenticProfile) HasCreatedById() bool`
 
 HasCreatedById returns a boolean if a field has been set.
+
+### GetOwnerUserId
+
+`func (o *AgenticProfile) GetOwnerUserId() string`
+
+GetOwnerUserId returns the OwnerUserId field if non-nil, zero value otherwise.
+
+### GetOwnerUserIdOk
+
+`func (o *AgenticProfile) GetOwnerUserIdOk() (*string, bool)`
+
+GetOwnerUserIdOk returns a tuple with the OwnerUserId field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetOwnerUserId
+
+`func (o *AgenticProfile) SetOwnerUserId(v string)`
+
+SetOwnerUserId sets OwnerUserId field to given value.
+
+### HasOwnerUserId
+
+`func (o *AgenticProfile) HasOwnerUserId() bool`
+
+HasOwnerUserId returns a boolean if a field has been set.
+
+### GetLocked
+
+`func (o *AgenticProfile) GetLocked() bool`
+
+GetLocked returns the Locked field if non-nil, zero value otherwise.
+
+### GetLockedOk
+
+`func (o *AgenticProfile) GetLockedOk() (*bool, bool)`
+
+GetLockedOk returns a tuple with the Locked field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetLocked
+
+`func (o *AgenticProfile) SetLocked(v bool)`
+
+SetLocked sets Locked field to given value.
+
+### HasLocked
+
+`func (o *AgenticProfile) HasLocked() bool`
+
+HasLocked returns a boolean if a field has been set.
+
+### GetSourceListingId
+
+`func (o *AgenticProfile) GetSourceListingId() int32`
+
+GetSourceListingId returns the SourceListingId field if non-nil, zero value otherwise.
+
+### GetSourceListingIdOk
+
+`func (o *AgenticProfile) GetSourceListingIdOk() (*int32, bool)`
+
+GetSourceListingIdOk returns a tuple with the SourceListingId field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSourceListingId
+
+`func (o *AgenticProfile) SetSourceListingId(v int32)`
+
+SetSourceListingId sets SourceListingId field to given value.
+
+### HasSourceListingId
+
+`func (o *AgenticProfile) HasSourceListingId() bool`
+
+HasSourceListingId returns a boolean if a field has been set.
+
+### GetSurface
+
+`func (o *AgenticProfile) GetSurface() string`
+
+GetSurface returns the Surface field if non-nil, zero value otherwise.
+
+### GetSurfaceOk
+
+`func (o *AgenticProfile) GetSurfaceOk() (*string, bool)`
+
+GetSurfaceOk returns a tuple with the Surface field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSurface
+
+`func (o *AgenticProfile) SetSurface(v string)`
+
+SetSurface sets Surface field to given value.
+
+### HasSurface
+
+`func (o *AgenticProfile) HasSurface() bool`
+
+HasSurface returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -22,10 +22,12 @@ Name | Type | Description | Notes
 **PysparkCode** | Pointer to **string** |  | [optional] 
 **PythonExtensions** | Pointer to **string** |  | [optional] 
 **StackType** | Pointer to **string** |  | [optional] 
+**OrganizationId** | Pointer to **string** |  | [optional] 
 **GeneratedAt** | Pointer to **time.Time** |  | [optional] 
 **ToolIds** | Pointer to **[]string** |  | [optional] 
 **CreatedAt** | Pointer to **time.Time** |  | [optional] 
 **UpdatedAt** | Pointer to **time.Time** |  | [optional] 
+**PipelineYaml** | Pointer to **string** |  | [optional] 
 
 ## Methods
 
@@ -496,6 +498,31 @@ SetStackType sets StackType field to given value.
 
 HasStackType returns a boolean if a field has been set.
 
+### GetOrganizationId
+
+`func (o *AgentDto) GetOrganizationId() string`
+
+GetOrganizationId returns the OrganizationId field if non-nil, zero value otherwise.
+
+### GetOrganizationIdOk
+
+`func (o *AgentDto) GetOrganizationIdOk() (*string, bool)`
+
+GetOrganizationIdOk returns a tuple with the OrganizationId field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetOrganizationId
+
+`func (o *AgentDto) SetOrganizationId(v string)`
+
+SetOrganizationId sets OrganizationId field to given value.
+
+### HasOrganizationId
+
+`func (o *AgentDto) HasOrganizationId() bool`
+
+HasOrganizationId returns a boolean if a field has been set.
+
 ### GetGeneratedAt
 
 `func (o *AgentDto) GetGeneratedAt() time.Time`
@@ -595,6 +622,31 @@ SetUpdatedAt sets UpdatedAt field to given value.
 `func (o *AgentDto) HasUpdatedAt() bool`
 
 HasUpdatedAt returns a boolean if a field has been set.
+
+### GetPipelineYaml
+
+`func (o *AgentDto) GetPipelineYaml() string`
+
+GetPipelineYaml returns the PipelineYaml field if non-nil, zero value otherwise.
+
+### GetPipelineYamlOk
+
+`func (o *AgentDto) GetPipelineYamlOk() (*string, bool)`
+
+GetPipelineYamlOk returns a tuple with the PipelineYaml field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPipelineYaml
+
+`func (o *AgentDto) SetPipelineYaml(v string)`
+
+SetPipelineYaml sets PipelineYaml field to given value.
+
+### HasPipelineYaml
+
+`func (o *AgentDto) HasPipelineYaml() bool`
+
+HasPipelineYaml returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

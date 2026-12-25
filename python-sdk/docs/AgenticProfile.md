@@ -10,12 +10,17 @@ Name | Type | Description | Notes
 **version** | **str** |  | [optional] 
 **description** | **str** |  | [optional] 
 **organization_id** | **str** |  | [optional] 
+**end_customer_id** | **str** |  | [optional] 
 **enabled** | **bool** |  | [optional] 
 **spec** | **str** |  | [optional] 
 **spec_yaml** | **str** |  | [optional] 
 **created_at** | **datetime** |  | [optional] 
 **updated_at** | **datetime** |  | [optional] 
 **created_by_id** | **int** |  | [optional] 
+**owner_user_id** | **str** |  | [optional] 
+**locked** | **bool** |  | [optional] 
+**source_listing_id** | **int** |  | [optional] 
+**surface** | **str** |  | [optional] 
 
 ## Example
 

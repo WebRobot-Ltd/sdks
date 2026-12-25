@@ -14,6 +14,7 @@ Name | Type | Description | Notes
 **agent_ids** | **List[str]** |  | [optional] 
 **created_at** | **datetime** |  | [optional] 
 **updated_at** | **datetime** |  | [optional] 
+**organization_id** | **str** |  | [optional] 
 
 ## Example
 

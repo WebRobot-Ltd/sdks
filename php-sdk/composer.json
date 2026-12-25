@@ -1,5 +1,7 @@
 {
-    "description": "OpenAPI",
+    "name": "webrobot/sdk",
+    "version": "2.0.0",
+    "description": "Spark-native ETL platform — agentic pipelines, data products, demo sandbox.",
     "keywords": [
         "openapitools",
         "openapi-generator",
@@ -30,9 +32,9 @@
         "friendsofphp/php-cs-fixer": "^3.5"
     },
     "autoload": {
-        "psr-4": { "OpenAPI\\Client\\" : "lib/" }
+        "psr-4": { "WebRobot\\" : "lib/" }
     },
     "autoload-dev": {
-        "psr-4": { "OpenAPI\\Client\\Test\\" : "test/" }
+        "psr-4": { "WebRobot\\Test\\" : "test/" }
     }
 }

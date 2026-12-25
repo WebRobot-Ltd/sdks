@@ -1,5 +1,5 @@
 /*
-OpenAPI
+WebRobot API
 
 Testing DefaultAPIService
 
@@ -14,7 +14,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	"testing"
-	openapiclient "github.com/GIT_USER_ID/GIT_REPO_ID"
+	openapiclient "github.com/WebRobot-Ltd/sdks/go-sdk"
 )
 
 func Test_webrobot_DefaultAPIService(t *testing.T) {
@@ -22,15 +22,278 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
 
+	t.Run("Test DefaultAPIService AcceptInvite", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var token string
+
+		resp, httpRes, err := apiClient.DefaultAPI.AcceptInvite(context.Background(), token).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AccessRequests", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AccessRequests(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Accoda", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Accoda(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Action", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+		var action string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Action(context.Background(), id, action).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AddClass", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AddClass(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AddEvent", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AddEvent(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AddHolder", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AddHolder(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AddInvestor", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AddInvestor(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 	t.Run("Test DefaultAPIService AddJobToProject", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
 		var projectId string
 
-		httpRes, err := apiClient.DefaultAPI.AddJobToProject(context.Background(), projectId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.AddJobToProject(context.Background(), projectId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AddMember", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AddMember(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AddSocialMedia", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AddSocialMedia(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AddThreadMembers", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.AddThreadMembers(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AdminList", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AdminList(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AgentProfileDraftDelete", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AgentProfileDraftDelete(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AgentProfileDraftGet", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AgentProfileDraftGet(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AgentProfileDraftPut", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AgentProfileDraftPut(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Analyze", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Analyze(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Answer", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var credentialId int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Answer(context.Background(), credentialId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AnswerByChat", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AnswerByChat(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AnswerForm", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		httpRes, err := apiClient.DefaultAPI.AnswerForm(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AppUserTrial", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AppUserTrial(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AppendAuditEvent", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AppendAuditEvent(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -39,9 +302,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.Apply(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Apply(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -52,9 +316,60 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.ApplyMigrations(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ApplyMigrations(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ApplyVariables", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ApplyVariables(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ApplyVariables1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ApplyVariables1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Approve", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Approve(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ApproveAccessRequest", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.ApproveAccessRequest(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -65,9 +380,92 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.ApproveBundle(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ApproveBundle(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ApproveRefundRequest", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.ApproveRefundRequest(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ApproveSocialPost", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.ApproveSocialPost(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Archive", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Archive(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ArchiveOrgMessageThread", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.ArchiveOrgMessageThread(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Ask", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Ask(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Assign", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var projectId int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Assign(context.Background(), projectId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -78,9 +476,96 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id string
 
-		httpRes, err := apiClient.DefaultAPI.AssignUserToOrganization(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.AssignUserToOrganization(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Assistant", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Assistant(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AssistantSettings", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AssistantSettings(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AssistantStatus", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.AssistantStatus(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Avvia", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Avvia(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService AwaitAnswer", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.AwaitAnswer(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Balance", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Balance(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Bootstrap", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Bootstrap(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -91,9 +576,80 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var organizationId string
 
-		httpRes, err := apiClient.DefaultAPI.BootstrapForOrganization(context.Background(), organizationId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.BootstrapForOrganization(context.Background(), organizationId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ByPath", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var site string
+
+		resp, httpRes, err := apiClient.DefaultAPI.ByPath(context.Background(), site).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService BySlug", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var site string
+		var slug string
+
+		resp, httpRes, err := apiClient.DefaultAPI.BySlug(context.Background(), site, slug).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CallMcpTool", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.CallMcpTool(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CallSelect", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CallSelect(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CamoufoxAdmission", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var projectId string
+		var jobId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.CamoufoxAdmission(context.Background(), projectId, jobId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -104,9 +660,38 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var eid string
 
-		httpRes, err := apiClient.DefaultAPI.Cancel(context.Background(), eid).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Cancel(context.Background(), eid).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Cancel1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Cancel1(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Cancel2", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Cancel2(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -117,9 +702,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var executionId string
 
-		httpRes, err := apiClient.DefaultAPI.CancelExecution(context.Background(), executionId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CancelExecution(context.Background(), executionId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -128,13 +714,42 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
+		var executionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.CancelExecution1(context.Background(), executionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CancelExecution2", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
 		var projectId string
 		var jobId string
 		var executionId string
 
-		httpRes, err := apiClient.DefaultAPI.CancelExecution1(context.Background(), projectId, jobId, executionId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CancelExecution2(context.Background(), projectId, jobId, executionId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CancelSocialPost", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.CancelSocialPost(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -146,9 +761,282 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var provider string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.CancelTraining(context.Background(), provider, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CancelTraining(context.Background(), provider, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Catalog", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Catalog(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CatalogStages", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CatalogStages(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ChatAllowance", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ChatAllowance(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ChatCompletions", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ChatCompletions(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ChatHost", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ChatHost(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ChatSessionDelete", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ChatSessionDelete(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ChatSessionDelete1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ChatSessionDelete1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ChatSessionGet", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ChatSessionGet(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ChatSessionGet1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ChatSessionGet1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ChatSessionPut", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ChatSessionPut(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ChatSessionPut1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ChatSessionPut1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ChatUsage", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ChatUsage(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Check", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Check(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Checkout", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Checkout(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CheckoutByocTrial", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CheckoutByocTrial(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ClaimEvent", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var eventId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.ClaimEvent(context.Background(), eventId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Classes", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Classes(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CleanupFinishedJobs", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CleanupFinishedJobs(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CleanupStaleByocSecrets", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CleanupStaleByocSecrets(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CloneListing", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.CloneListing(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CmfAwaitResolution", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var sessionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.CmfAwaitResolution(context.Background(), sessionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CmfAwaitResolution1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var sessionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.CmfAwaitResolution1(context.Background(), sessionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -159,9 +1047,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var sessionId string
 
-		httpRes, err := apiClient.DefaultAPI.CmfClose(context.Background(), sessionId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CmfClose(context.Background(), sessionId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CmfClose1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var sessionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.CmfClose1(context.Background(), sessionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -170,9 +1073,78 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CmfOpen(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CmfOpen(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CmfOpen1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CmfOpen1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CmfResume", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var sessionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.CmfResume(context.Background(), sessionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CmfResume1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var sessionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.CmfResume1(context.Background(), sessionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CmfStatus", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var sessionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.CmfStatus(context.Background(), sessionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CmfStatus1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var sessionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.CmfStatus1(context.Background(), sessionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -181,9 +1153,60 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CmfStep(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CmfStep(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CmfStep1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CmfStep1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Compare", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Compare(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CompleteOnboarding", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CompleteOnboarding(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CompleteSocialMedia", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.CompleteSocialMedia(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -194,9 +1217,86 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var eid string
 
-		httpRes, err := apiClient.DefaultAPI.Completion(context.Background(), eid).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Completion(context.Background(), eid).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Confirm", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Confirm(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Confirm1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Confirm1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ConfirmByocTrial", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ConfirmByocTrial(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Connect", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var credentialId int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Connect(context.Background(), credentialId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Connections", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Connections(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Cooccurrence", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Cooccurrence(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -207,9 +1307,132 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var agentId string
 
-		httpRes, err := apiClient.DefaultAPI.CopyAgent(context.Background(), agentId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CopyAgent(context.Background(), agentId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Counts", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Counts(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Create", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Create(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Create1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Create1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Create2", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Create2(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Create3", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Create3(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Create4", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var collection string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Create4(context.Background(), collection).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Create5", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Create5(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Create6", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Create6(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Create7", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Create7(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateAccessRequest", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateAccessRequest(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -218,9 +1441,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CreateAgent(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CreateAgent(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateAnalyticsReport", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateAnalyticsReport(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -229,9 +1465,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CreateApiKey(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CreateApiKey(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -240,9 +1477,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CreateBillingPlan(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CreateBillingPlan(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -251,9 +1489,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CreateCategory(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CreateCategory(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -262,9 +1501,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CreateCloudCredential(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CreateCloudCredential(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -273,9 +1513,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CreateCronJob(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CreateCronJob(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -284,9 +1525,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CreateCustomPlan(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CreateCustomPlan(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -295,9 +1537,46 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CreateDataset(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CreateDataset(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateDataset1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateDataset1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateDataset2", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateDataset2(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateMcpServer", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateMcpServer(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -306,9 +1585,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CreateOrUpdateVersion(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CreateOrUpdateVersion(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateOrgMessageThread", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateOrgMessageThread(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -317,9 +1609,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CreateOrganization(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CreateOrganization(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -328,9 +1621,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CreateProfile(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CreateProfile(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -339,9 +1633,70 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.CreateProject(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CreateProject(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateRound", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateRound(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateSocialAutomation", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateSocialAutomation(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateSocialChatbot", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateSocialChatbot(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateSocialConnection", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateSocialConnection(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateSocialPost", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateSocialPost(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -353,9 +1708,71 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var projectId string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.CreateTask(context.Background(), projectId, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.CreateTask(context.Background(), projectId, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateThread", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateThread(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateTrigger", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateTrigger(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService CreateUserInvite", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.CreateUserInvite(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Csv", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		httpRes, err := apiClient.DefaultAPI.Csv(context.Background()).Execute()
+
+		require.Nil(t, err)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Decommission", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Decommission(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -366,9 +1783,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var credentialId string
 
-		httpRes, err := apiClient.DefaultAPI.DecryptField(context.Background(), credentialId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DecryptField(context.Background(), credentialId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -377,12 +1795,112 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Delete(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Delete1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Delete1(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Delete2", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var collection string
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Delete2(context.Background(), collection, id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Delete3", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
 		var table string
 		var id string
 
-		httpRes, err := apiClient.DefaultAPI.Delete(context.Background(), table, id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Delete3(context.Background(), table, id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Delete4", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Delete4(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Delete5", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var tenantId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Delete5(context.Background(), tenantId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Delete6", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Delete6(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Delete7", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var slug string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Delete7(context.Background(), slug).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -393,9 +1911,38 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var agentId string
 
-		httpRes, err := apiClient.DefaultAPI.DeleteAgent(context.Background(), agentId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteAgent(context.Background(), agentId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeleteAgenticSchedule", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var name string
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteAgenticSchedule(context.Background(), name).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeleteAnalyticsReport", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteAnalyticsReport(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -406,9 +1953,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var keyId string
 
-		httpRes, err := apiClient.DefaultAPI.DeleteApiKey(context.Background(), keyId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteApiKey(context.Background(), keyId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -419,9 +1967,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int32
 
-		httpRes, err := apiClient.DefaultAPI.DeleteBillingPlan(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteBillingPlan(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -432,9 +1981,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var categoryId string
 
-		httpRes, err := apiClient.DefaultAPI.DeleteCategory(context.Background(), categoryId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteCategory(context.Background(), categoryId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -445,9 +1995,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var credentialId string
 
-		httpRes, err := apiClient.DefaultAPI.DeleteCloudCredential(context.Background(), credentialId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteCloudCredential(context.Background(), credentialId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -458,9 +2009,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var name string
 
-		httpRes, err := apiClient.DefaultAPI.DeleteCronJob(context.Background(), name).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteCronJob(context.Background(), name).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -471,35 +2023,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var datasetId string
 
-		httpRes, err := apiClient.DefaultAPI.DeleteDataset(context.Background(), datasetId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteDataset(context.Background(), datasetId).Execute()
 
 		require.Nil(t, err)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test DefaultAPIService DeleteDataset1", func(t *testing.T) {
-
-		t.Skip("skip test")  // remove to run test
-
-		var datasetId string
-
-		httpRes, err := apiClient.DefaultAPI.DeleteDataset1(context.Background(), datasetId).Execute()
-
-		require.Nil(t, err)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test DefaultAPIService DeleteDatasetVersion", func(t *testing.T) {
-
-		t.Skip("skip test")  // remove to run test
-
-		var versionsetId string
-
-		httpRes, err := apiClient.DefaultAPI.DeleteDatasetVersion(context.Background(), versionsetId).Execute()
-
-		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -510,9 +2037,52 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.DeleteInstallation(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteInstallation(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeleteJobById", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var jobId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteJobById(context.Background(), jobId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeleteMcpServer", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteMcpServer(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeleteOrganization", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteOrganization(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -523,9 +2093,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int32
 
-		httpRes, err := apiClient.DefaultAPI.DeleteProfile(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteProfile(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -536,9 +2107,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var projectId string
 
-		httpRes, err := apiClient.DefaultAPI.DeleteProject(context.Background(), projectId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteProject(context.Background(), projectId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -549,9 +2121,80 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var extensionId string
 
-		httpRes, err := apiClient.DefaultAPI.DeletePythonExtension(context.Background(), extensionId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeletePythonExtension(context.Background(), extensionId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeleteSocialAutomation", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteSocialAutomation(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeleteSocialChatbot", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteSocialChatbot(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeleteSocialConnection", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteSocialConnection(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeleteSocialMedia", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteSocialMedia(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeleteSocialPost", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteSocialPost(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -564,9 +2207,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var jobId string
 		var taskId string
 
-		httpRes, err := apiClient.DefaultAPI.DeleteTask(context.Background(), projectId, jobId, taskId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteTask(context.Background(), projectId, jobId, taskId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeleteTrigger", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteTrigger(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -577,9 +2235,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id string
 
-		httpRes, err := apiClient.DefaultAPI.DeleteUserInvite(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteUserInvite(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -590,9 +2249,60 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.DeleteVersion(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeleteVersion(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Deploy", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Deploy(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeploymentStatus", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeploymentStatus(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Deployments", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Deployments(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Deployments1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Deployments1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -603,9 +2313,66 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.DeprecateBundle(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DeprecateBundle(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeregisterRemote", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var sessionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeregisterRemote(context.Background(), sessionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DeregisterRemote1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var sessionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.DeregisterRemote1(context.Background(), sessionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Detail", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Detail(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Detail1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Detail1(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -616,9 +2383,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var pluginId string
 
-		httpRes, err := apiClient.DefaultAPI.DisablePlugin(context.Background(), pluginId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DisablePlugin(context.Background(), pluginId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -629,9 +2397,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.DisablePlugin1(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DisablePlugin1(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -643,9 +2412,76 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var pluginInstallationId int64
 		var organizationId string
 
-		httpRes, err := apiClient.DefaultAPI.DisablePluginForOrganization(context.Background(), pluginInstallationId, organizationId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DisablePluginForOrganization(context.Background(), pluginInstallationId, organizationId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Disconnect", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var credentialId int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Disconnect(context.Background(), credentialId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Disconnect1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Disconnect1(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService DistributeSocialDrafts", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.DistributeSocialDrafts(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Distribution", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Distribution(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Documents", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Documents(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -683,9 +2519,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var provider string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.DownloadModel(context.Background(), provider, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.DownloadModel(context.Background(), provider, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -703,6 +2540,58 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 	})
 
+	t.Run("Test DefaultAPIService Elenca", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Elenca(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Elimina", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Elimina(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Email", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Email(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Emotions", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Emotions(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 	t.Run("Test DefaultAPIService EnableByPluginIdForOrganization", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
@@ -710,9 +2599,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var pluginId string
 		var organizationId string
 
-		httpRes, err := apiClient.DefaultAPI.EnableByPluginIdForOrganization(context.Background(), pluginId, organizationId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.EnableByPluginIdForOrganization(context.Background(), pluginId, organizationId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -723,9 +2613,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var pluginId string
 
-		httpRes, err := apiClient.DefaultAPI.EnablePlugin(context.Background(), pluginId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.EnablePlugin(context.Background(), pluginId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -736,9 +2627,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.EnablePlugin1(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.EnablePlugin1(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -750,9 +2642,34 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var pluginInstallationId int64
 		var organizationId string
 
-		httpRes, err := apiClient.DefaultAPI.EnablePluginForOrganization(context.Background(), pluginInstallationId, organizationId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.EnablePluginForOrganization(context.Background(), pluginInstallationId, organizationId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService EnsureIndex", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.EnsureIndex(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Estimate", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Estimate(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -763,9 +2680,64 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var provider string
 
-		httpRes, err := apiClient.DefaultAPI.EstimateCost(context.Background(), provider).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.EstimateCost(context.Background(), provider).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Eventi", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Eventi(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Events", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Events(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Execute", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var pipelineName string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Execute(context.Background(), pipelineName).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Execute1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var agentId int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Execute1(context.Background(), agentId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -776,9 +2748,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var pipelineName string
 
-		httpRes, err := apiClient.DefaultAPI.ExecuteDemo(context.Background(), pipelineName).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ExecuteDemo(context.Background(), pipelineName).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -789,9 +2762,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var country string
 
-		httpRes, err := apiClient.DefaultAPI.ExecuteJob(context.Background(), country).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ExecuteJob(context.Background(), country).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -803,9 +2777,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var projectId string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.ExecuteJob1(context.Background(), projectId, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ExecuteJob1(context.Background(), projectId, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -814,9 +2789,80 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ExecuteQuery(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ExecuteQuery(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ExecutionDetail", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var eid string
+
+		resp, httpRes, err := apiClient.DefaultAPI.ExecutionDetail(context.Background(), eid).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ExecutionLogs", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var executionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.ExecutionLogs(context.Background(), executionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ExecutionLogs1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var eid string
+
+		resp, httpRes, err := apiClient.DefaultAPI.ExecutionLogs1(context.Background(), eid).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ExecutionOutput", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var executionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.ExecutionOutput(context.Background(), executionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ExecutionStatus", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var executionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.ExecutionStatus(context.Background(), executionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -825,9 +2871,74 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ExtractDirect(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ExtractDirect(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Facets", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Facets(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Failed", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var executionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Failed(context.Background(), executionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Ferma", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Ferma(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Fetch", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Fetch(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService FileRefundRequest", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.FileRefundRequest(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -838,9 +2949,60 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var table string
 
-		httpRes, err := apiClient.DefaultAPI.FindAll(context.Background(), table).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.FindAll(context.Background(), table).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService FissaPesi", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.FissaPesi(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Fleet", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Fleet(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ForgotPassword", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ForgotPassword(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Form", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Form(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -849,9 +3011,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GeneratePipeline(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GeneratePipeline(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GeneratePipeline1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.GeneratePipeline1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -862,9 +3037,156 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var extensionId string
 
-		httpRes, err := apiClient.DefaultAPI.GeneratePysparkCode(context.Background(), extensionId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GeneratePysparkCode(context.Background(), extensionId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GeneratePythonTransform", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.GeneratePythonTransform(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GeneratePythonTransform1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.GeneratePythonTransform1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Get", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Get(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Get1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Get1(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Get2", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Get2(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Get3", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Get3(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Get4", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Get4(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Get5", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Get5(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Get6", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Get6(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Get7", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var tenantId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Get7(context.Background(), tenantId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Get8", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var slug string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Get8(context.Background(), slug).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -876,9 +3198,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var categoryId string
 		var agentId string
 
-		httpRes, err := apiClient.DefaultAPI.GetAgent(context.Background(), categoryId, agentId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetAgent(context.Background(), categoryId, agentId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetAgentById", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var agentId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetAgentById(context.Background(), agentId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -889,9 +3226,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var agentId string
 
-		httpRes, err := apiClient.DefaultAPI.GetAgentExtensions(context.Background(), agentId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetAgentExtensions(context.Background(), agentId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -903,9 +3241,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var categoryId string
 		var agentName string
 
-		httpRes, err := apiClient.DefaultAPI.GetAgentFromName(context.Background(), categoryId, agentName).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetAgentFromName(context.Background(), categoryId, agentName).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetAgentProfile", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetAgentProfile(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -916,9 +3269,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var agentId string
 
-		httpRes, err := apiClient.DefaultAPI.GetAgentPythonExtensions(context.Background(), agentId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetAgentPythonExtensions(context.Background(), agentId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetAgenticProfileLink", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var agentId int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetAgenticProfileLink(context.Background(), agentId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -929,9 +3297,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var categoryId string
 
-		httpRes, err := apiClient.DefaultAPI.GetAllAgents(context.Background(), categoryId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetAllAgents(context.Background(), categoryId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetAllAgentsAcrossCategories", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetAllAgentsAcrossCategories(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -940,9 +3321,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetAllCategories(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetAllCategories(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -951,20 +3333,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetAllCloudCredentials(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetAllCloudCredentials(context.Background()).Execute()
 
 		require.Nil(t, err)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test DefaultAPIService GetAllDatasetVersions", func(t *testing.T) {
-
-		t.Skip("skip test")  // remove to run test
-
-		httpRes, err := apiClient.DefaultAPI.GetAllDatasetVersions(context.Background()).Execute()
-
-		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -973,20 +3345,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetAllDatasets(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetAllDatasets(context.Background()).Execute()
 
 		require.Nil(t, err)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test DefaultAPIService GetAllDatasets1", func(t *testing.T) {
-
-		t.Skip("skip test")  // remove to run test
-
-		httpRes, err := apiClient.DefaultAPI.GetAllDatasets1(context.Background()).Execute()
-
-		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -995,9 +3357,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetAllInstallations(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetAllInstallations(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetAllJobs", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetAllJobs(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1006,9 +3381,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetAllProjects(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetAllProjects(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1020,9 +3396,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var projectId string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.GetAllTasks(context.Background(), projectId, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetAllTasks(context.Background(), projectId, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1031,22 +3408,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetAllVersions(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetAllVersions(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
 
-	t.Run("Test DefaultAPIService GetAllVersionsets", func(t *testing.T) {
+	t.Run("Test DefaultAPIService GetAnalyticsReport", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		var datasetId string
+		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.GetAllVersionsets(context.Background(), datasetId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetAnalyticsReport(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1055,9 +3434,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetBillingPlans(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetBillingPlans(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1066,9 +3446,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetBootstrapStatus(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetBootstrapStatus(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1079,9 +3460,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.GetBundleScan(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetBundleScan(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1093,9 +3475,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var table string
 		var id string
 
-		httpRes, err := apiClient.DefaultAPI.GetById(context.Background(), table, id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetById(context.Background(), table, id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetCachedPipeline", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetCachedPipeline(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1104,9 +3501,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetCapabilities(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetCapabilities(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1115,9 +3513,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetCatalogStages(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetCatalogStages(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1128,9 +3527,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var categoryId string
 
-		httpRes, err := apiClient.DefaultAPI.GetCategory(context.Background(), categoryId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetCategory(context.Background(), categoryId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1141,9 +3541,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var categoryName string
 
-		httpRes, err := apiClient.DefaultAPI.GetCategoryFromName(context.Background(), categoryName).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetCategoryFromName(context.Background(), categoryName).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1154,9 +3555,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var credentialId string
 
-		httpRes, err := apiClient.DefaultAPI.GetCloudCredentialById(context.Background(), credentialId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetCloudCredentialById(context.Background(), credentialId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1167,9 +3569,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var provider string
 
-		httpRes, err := apiClient.DefaultAPI.GetCloudCredentialsByProvider(context.Background(), provider).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetCloudCredentialsByProvider(context.Background(), provider).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1180,9 +3583,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var name string
 
-		httpRes, err := apiClient.DefaultAPI.GetCronJob(context.Background(), name).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetCronJob(context.Background(), name).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1191,9 +3595,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetCurrentUser(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetCurrentUser(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1204,22 +3609,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var datasetId string
 
-		httpRes, err := apiClient.DefaultAPI.GetDataset(context.Background(), datasetId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetDataset(context.Background(), datasetId).Execute()
 
 		require.Nil(t, err)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test DefaultAPIService GetDataset1", func(t *testing.T) {
-
-		t.Skip("skip test")  // remove to run test
-
-		var datasetId string
-
-		httpRes, err := apiClient.DefaultAPI.GetDataset1(context.Background(), datasetId).Execute()
-
-		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1230,9 +3623,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var datasetId string
 
-		httpRes, err := apiClient.DefaultAPI.GetDatasetFields(context.Background(), datasetId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetDatasetFields(context.Background(), datasetId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1243,97 +3637,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var taskId string
 
-		httpRes, err := apiClient.DefaultAPI.GetDatasetInfoByTask(context.Background(), taskId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetDatasetInfoByTask(context.Background(), taskId).Execute()
 
 		require.Nil(t, err)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test DefaultAPIService GetDatasetInputFile", func(t *testing.T) {
-
-		t.Skip("skip test")  // remove to run test
-
-		var datasetId string
-
-		httpRes, err := apiClient.DefaultAPI.GetDatasetInputFile(context.Background(), datasetId).Execute()
-
-		require.Nil(t, err)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test DefaultAPIService GetDatasetInputFilePagination", func(t *testing.T) {
-
-		t.Skip("skip test")  // remove to run test
-
-		var offset int32
-		var datasetId string
-		var limit int32
-
-		httpRes, err := apiClient.DefaultAPI.GetDatasetInputFilePagination(context.Background(), offset, datasetId, limit).Execute()
-
-		require.Nil(t, err)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test DefaultAPIService GetDatasetInputFileSize", func(t *testing.T) {
-
-		t.Skip("skip test")  // remove to run test
-
-		var datasetId string
-
-		httpRes, err := apiClient.DefaultAPI.GetDatasetInputFileSize(context.Background(), datasetId).Execute()
-
-		require.Nil(t, err)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test DefaultAPIService GetDatasetStatus", func(t *testing.T) {
-
-		t.Skip("skip test")  // remove to run test
-
-		var datasetId string
-
-		httpRes, err := apiClient.DefaultAPI.GetDatasetStatus(context.Background(), datasetId).Execute()
-
-		require.Nil(t, err)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test DefaultAPIService GetDatasetVersionInputFile", func(t *testing.T) {
-
-		t.Skip("skip test")  // remove to run test
-
-		var categoryId string
-		var jobId string
-		var versionsetId string
-		var datasetId string
-
-		httpRes, err := apiClient.DefaultAPI.GetDatasetVersionInputFile(context.Background(), categoryId, jobId, versionsetId, datasetId).Execute()
-
-		require.Nil(t, err)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test DefaultAPIService GetDatasetVersionInputFilePagination", func(t *testing.T) {
-
-		t.Skip("skip test")  // remove to run test
-
-		var projectId string
-		var botId string
-		var offset int32
-		var limit int32
-		var versionsetId string
-		var datasetId string
-
-		httpRes, err := apiClient.DefaultAPI.GetDatasetVersionInputFilePagination(context.Background(), projectId, botId, offset, limit, versionsetId, datasetId).Execute()
-
-		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1342,9 +3649,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetEffectiveEntitlements(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetEffectiveEntitlements(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetEndCustomer", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var projectId int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetEndCustomer(context.Background(), projectId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1355,9 +3677,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var executionId string
 
-		httpRes, err := apiClient.DefaultAPI.GetExecutionLogs(context.Background(), executionId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetExecutionLogs(context.Background(), executionId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1370,9 +3693,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var jobId string
 		var executionId string
 
-		httpRes, err := apiClient.DefaultAPI.GetExecutionLogs1(context.Background(), projectId, jobId, executionId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetExecutionLogs1(context.Background(), projectId, jobId, executionId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1383,9 +3707,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var executionId string
 
-		httpRes, err := apiClient.DefaultAPI.GetExecutionOutput(context.Background(), executionId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetExecutionOutput(context.Background(), executionId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1396,9 +3721,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var executionId string
 
-		httpRes, err := apiClient.DefaultAPI.GetExecutionStatus(context.Background(), executionId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetExecutionStatus(context.Background(), executionId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1411,9 +3737,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var jobId string
 		var executionId string
 
-		httpRes, err := apiClient.DefaultAPI.GetExecutionStatus1(context.Background(), projectId, jobId, executionId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetExecutionStatus1(context.Background(), projectId, jobId, executionId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1422,9 +3749,26 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetHealth(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetHealth(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetHfRepoStats", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var type_ string
+		var owner string
+		var repo string
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetHfRepoStats(context.Background(), type_, owner, repo).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1449,9 +3793,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var country string
 
-		httpRes, err := apiClient.DefaultAPI.GetImagesSimplified(context.Background(), country).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetImagesSimplified(context.Background(), country).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1460,9 +3805,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetInfo(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetInfo(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1471,9 +3817,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetInfo1(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetInfo1(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetInfo2", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetInfo2(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1484,9 +3843,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.GetInstallationById(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetInstallationById(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1495,12 +3855,41 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetJob(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetJob1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
 		var projectId string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.GetJob(context.Background(), projectId, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetJob1(context.Background(), projectId, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetJobById", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var jobId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetJobById(context.Background(), jobId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1512,9 +3901,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var projectId string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.GetJobLogs(context.Background(), projectId, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetJobLogs(context.Background(), projectId, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1526,9 +3916,109 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var projectId string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.GetJobMetrics(context.Background(), projectId, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetJobMetrics(context.Background(), projectId, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetLatestJobOutput", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var projectId string
+		var jobId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetLatestJobOutput(context.Background(), projectId, jobId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetLatestPipelineOutput", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetLatestPipelineOutput(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetMarketplaceSellerPayout", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var kind string
+		var itemId int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetMarketplaceSellerPayout(context.Background(), kind, itemId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetMcpServer", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetMcpServer(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetOne", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var collection string
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetOne(context.Background(), collection, id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetOne1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var taskId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetOne1(context.Background(), taskId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetOne2", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetOne2(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1539,9 +4029,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id string
 
-		httpRes, err := apiClient.DefaultAPI.GetOrganization(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetOrganization(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1552,9 +4043,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var organizationId string
 
-		httpRes, err := apiClient.DefaultAPI.GetOrganizationPlugins(context.Background(), organizationId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetOrganizationPlugins(context.Background(), organizationId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1565,9 +4057,38 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id string
 
-		httpRes, err := apiClient.DefaultAPI.GetOrganizationUsers(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetOrganizationUsers(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetPartnerBillingSplit", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var orgId int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetPartnerBillingSplit(context.Background(), orgId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetPartnerTenants", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var orgId int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetPartnerTenants(context.Background(), orgId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1578,9 +4099,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var type_ string
 
-		httpRes, err := apiClient.DefaultAPI.GetPartnersByType(context.Background(), type_).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetPartnersByType(context.Background(), type_).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetPipeline", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetPipeline(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1589,9 +4125,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetPluginInfo(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetPluginInfo(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1600,9 +4137,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetPluginInfo1(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetPluginInfo1(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1611,9 +4149,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetPluginInfo2(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetPluginInfo2(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1624,9 +4163,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var pluginInstallationId int64
 
-		httpRes, err := apiClient.DefaultAPI.GetPluginOrganizations(context.Background(), pluginInstallationId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetPluginOrganizations(context.Background(), pluginInstallationId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1637,9 +4177,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var pluginId string
 
-		httpRes, err := apiClient.DefaultAPI.GetPluginUsage(context.Background(), pluginId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetPluginUsage(context.Background(), pluginId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1650,9 +4191,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int32
 
-		httpRes, err := apiClient.DefaultAPI.GetProfile(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetProfile(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1663,9 +4205,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var projectId string
 
-		httpRes, err := apiClient.DefaultAPI.GetProject(context.Background(), projectId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetProject(context.Background(), projectId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1676,9 +4219,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var projectName string
 
-		httpRes, err := apiClient.DefaultAPI.GetProjectFromName(context.Background(), projectName).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetProjectFromName(context.Background(), projectName).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1689,9 +4233,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var projectId string
 
-		httpRes, err := apiClient.DefaultAPI.GetProjectJobs(context.Background(), projectId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetProjectJobs(context.Background(), projectId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1702,9 +4247,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var projectId string
 
-		httpRes, err := apiClient.DefaultAPI.GetProjectMetrics(context.Background(), projectId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetProjectMetrics(context.Background(), projectId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1715,9 +4261,78 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var projectId string
 
-		httpRes, err := apiClient.DefaultAPI.GetProjectSchedule(context.Background(), projectId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetProjectSchedule(context.Background(), projectId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetRegisteredRemote", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var sessionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetRegisteredRemote(context.Background(), sessionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetRegisteredRemote1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var sessionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetRegisteredRemote1(context.Background(), sessionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetRenderedProfile", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		httpRes, err := apiClient.DefaultAPI.GetRenderedProfile(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetResolvedPipelineYaml", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var agentId string
+
+		httpRes, err := apiClient.DefaultAPI.GetResolvedPipelineYaml(context.Background(), agentId).Execute()
+
+		require.Nil(t, err)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetSocialPost", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetSocialPost(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1728,9 +4343,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var name string
 
-		httpRes, err := apiClient.DefaultAPI.GetStage(context.Background(), name).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetStage(context.Background(), name).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1741,9 +4357,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var country string
 
-		httpRes, err := apiClient.DefaultAPI.GetStatus(context.Background(), country).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetStatus(context.Background(), country).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1752,9 +4369,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetSupportedExtensionTypes(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetSupportedExtensionTypes(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1765,9 +4383,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var provider string
 
-		httpRes, err := apiClient.DefaultAPI.GetSupportedModels(context.Background(), provider).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetSupportedModels(context.Background(), provider).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1776,9 +4395,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetSupportedProviders(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetSupportedProviders(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1787,9 +4407,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetSystemLogs(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetSystemLogs(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1798,9 +4419,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetTableColumns(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetTableColumns(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1813,9 +4435,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var jobId string
 		var taskId string
 
-		httpRes, err := apiClient.DefaultAPI.GetTask(context.Background(), projectId, jobId, taskId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetTask(context.Background(), projectId, jobId, taskId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1826,9 +4449,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var datasetId string
 
-		httpRes, err := apiClient.DefaultAPI.GetTaskByOutputDataset(context.Background(), datasetId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetTaskByOutputDataset(context.Background(), datasetId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1841,9 +4465,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var jobId string
 		var taskId string
 
-		httpRes, err := apiClient.DefaultAPI.GetTaskMetrics(context.Background(), projectId, jobId, taskId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetTaskMetrics(context.Background(), projectId, jobId, taskId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1856,9 +4481,48 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var jobId string
 		var taskId string
 
-		httpRes, err := apiClient.DefaultAPI.GetTaskStatus(context.Background(), projectId, jobId, taskId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetTaskStatus(context.Background(), projectId, jobId, taskId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetTenantPricing", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var orgId int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetTenantPricing(context.Background(), orgId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetTerms", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetTerms(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetTourState", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetTourState(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1870,9 +4534,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var provider string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.GetTrainingLogs(context.Background(), provider, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetTrainingLogs(context.Background(), provider, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1884,9 +4549,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var provider string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.GetTrainingStatus(context.Background(), provider, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetTrainingStatus(context.Background(), provider, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1895,24 +4561,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetUiDefinitions(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetUiDefinitions(context.Background()).Execute()
 
 		require.Nil(t, err)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test DefaultAPIService GetUploadFileUrl", func(t *testing.T) {
-
-		t.Skip("skip test")  // remove to run test
-
-		var projectId string
-		var botId string
-		var attachmentName string
-
-		httpRes, err := apiClient.DefaultAPI.GetUploadFileUrl(context.Background(), projectId, botId, attachmentName).Execute()
-
-		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1921,9 +4573,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetUrlDownload(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetUrlDownload(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1932,9 +4585,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetUrlUpload(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetUrlUpload(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService GetUserInvite", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.GetUserInvite(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1943,9 +4611,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.GetUserInvites(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetUserInvites(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1957,9 +4626,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var buildType string
 		var buildNumber int32
 
-		httpRes, err := apiClient.DefaultAPI.GetVersionByBuildTypeAndBuildNumber(context.Background(), buildType, buildNumber).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetVersionByBuildTypeAndBuildNumber(context.Background(), buildType, buildNumber).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -1970,50 +4640,36 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.GetVersionById(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GetVersionById(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
 
-	t.Run("Test DefaultAPIService GetVersionset", func(t *testing.T) {
+	t.Run("Test DefaultAPIService Grant", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		var versionsetId string
-
-		httpRes, err := apiClient.DefaultAPI.GetVersionset(context.Background(), versionsetId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Grant(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
 
-	t.Run("Test DefaultAPIService GetVersionsetFromVersion", func(t *testing.T) {
+	t.Run("Test DefaultAPIService GrantUserCredits", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		var datasetId string
-		var version string
+		var slug string
 
-		httpRes, err := apiClient.DefaultAPI.GetVersionsetFromVersion(context.Background(), datasetId, version).Execute()
-
-		require.Nil(t, err)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test DefaultAPIService GetVersionsetFromVersionBase", func(t *testing.T) {
-
-		t.Skip("skip test")  // remove to run test
-
-		var datasetId string
-		var version string
-
-		httpRes, err := apiClient.DefaultAPI.GetVersionsetFromVersionBase(context.Background(), datasetId, version).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.GrantUserCredits(context.Background(), slug).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2022,9 +4678,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.HealthCheck(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.HealthCheck(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2033,9 +4690,72 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.HealthCheck1(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.HealthCheck1(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Heartbeat", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Heartbeat(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Holders", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Holders(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService HookSecret", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var slug string
+
+		resp, httpRes, err := apiClient.DefaultAPI.HookSecret(context.Background(), slug).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ImportMembers", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ImportMembers(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ImpostaLimiti", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ImpostaLimiti(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2046,9 +4766,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var datasetId string
 
-		httpRes, err := apiClient.DefaultAPI.IndexDataset(context.Background(), datasetId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.IndexDataset(context.Background(), datasetId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService IndexDatasetToElasticsearch", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var datasetId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.IndexDatasetToElasticsearch(context.Background(), datasetId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2057,9 +4792,60 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.Infer(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Infer(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService InferVariables", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.InferVariables(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService InferVariables1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.InferVariables1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService InferenceStatus", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var jobId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.InferenceStatus(context.Background(), jobId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Ingest", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Ingest(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2070,9 +4856,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var table string
 
-		httpRes, err := apiClient.DefaultAPI.Insert(context.Background(), table).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Insert(context.Background(), table).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Install", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var source string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Install(context.Background(), source).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2081,9 +4882,62 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.InstallBundle(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.InstallBundle(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Invite", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Invite(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService InviteByToken", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var token string
+
+		resp, httpRes, err := apiClient.DefaultAPI.InviteByToken(context.Background(), token).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Issue", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Issue(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService IssueAll", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.IssueAll(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2095,9 +4949,387 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var projectId string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.JobCompletionWebhook(context.Background(), projectId, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.JobCompletionWebhook(context.Background(), projectId, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService JobCredentials", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var projectId string
+		var jobId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.JobCredentials(context.Background(), projectId, jobId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService JoinKey", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.JoinKey(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService LaunchOfferStatus", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.LaunchOfferStatus(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService LeggiLimiti", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.LeggiLimiti(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService LeggiPesi", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.LeggiPesi(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService LicenseCollected", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.LicenseCollected(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService LicenseSweep", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.LicenseSweep(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService LicenzaOrganizzazione", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var orgId int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.LicenzaOrganizzazione(context.Background(), orgId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService LicenzeOrganizzazioni", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.LicenzeOrganizzazioni(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Link", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Link(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List10", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List10(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List11", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List11(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List12", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var collection string
+
+		resp, httpRes, err := apiClient.DefaultAPI.List12(context.Background(), collection).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List13", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List13(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List14", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List14(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List15", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List15(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List16", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List16(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List17", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List17(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List18", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List18(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List19", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List19(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List2", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List2(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List3", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List3(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List4", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var site string
+
+		resp, httpRes, err := apiClient.DefaultAPI.List4(context.Background(), site).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List5", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List5(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List6", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List6(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List7", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List7(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List8", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List8(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService List9", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.List9(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2106,9 +5338,72 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListAdapters(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListAdapters(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListAgentProfiles", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListAgentProfiles(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListAgenticSchedules", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListAgenticSchedules(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListAgentsForProfile", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListAgentsForProfile(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListAllRefundRequests", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListAllRefundRequests(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListAnalyticsReports", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListAnalyticsReports(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2117,9 +5412,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListApiKeys(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListApiKeys(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListAssignees", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var projectId int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListAssignees(context.Background(), projectId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2128,9 +5438,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListAvailable(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListAvailable(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2139,9 +5450,58 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListBundles(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListBundles(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListBundles1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListBundles1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListByocTrialOffers", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListByocTrialOffers(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListCaptchaNotifications", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListCaptchaNotifications(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListCaptchaNotifications1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListCaptchaNotifications1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2150,9 +5510,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListCharges(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListCharges(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2161,9 +5522,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListCliPlugins(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListCliPlugins(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2172,9 +5534,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListCronJobs(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListCronJobs(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2183,9 +5546,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListDemos(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListDemos(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListDemos1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListDemos1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2194,9 +5570,46 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListExecutions(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListExecutions(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListInvestors", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListInvestors(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListJobs", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListJobs(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListMcpServers", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListMcpServers(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2205,9 +5618,74 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListMyAdapters(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListMyAdapters(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListMyHfDatasets", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListMyHfDatasets(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListMyHfModels", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListMyHfModels(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListNetworkNodes", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListNetworkNodes(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListNodes", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListNodes(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListOrganizations", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListOrganizations(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2216,9 +5694,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListPayouts(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListPayouts(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListPipelines", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListPipelines(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2227,9 +5718,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListPlugins(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListPlugins(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2238,9 +5730,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListProfiles(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListProfiles(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2249,9 +5742,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListProviders(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListProviders(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListRefundRequests", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListRefundRequests(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2260,9 +5766,144 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListRevenueShare(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListRevenueShare(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListRounds", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListRounds(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListSocialAutomations", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListSocialAutomations(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListSocialChatMessages", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListSocialChatMessages(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListSocialChatbots", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListSocialChatbots(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListSocialConnections", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListSocialConnections(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListSocialContacts", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListSocialContacts(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListSocialInteractions", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListSocialInteractions(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListSocialMedia", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListSocialMedia(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListSocialPlatforms", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListSocialPlatforms(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListSocialPosts", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListSocialPosts(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListSources", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListSources(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2271,9 +5912,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListStages(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListStages(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2282,9 +5924,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListStages1(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListStages1(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2293,9 +5936,85 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ListTables(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ListTables(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ListTriggers", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ListTriggers(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService LockAgent", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var agentId int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.LockAgent(context.Background(), agentId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Log", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		httpRes, err := apiClient.DefaultAPI.Log(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Login", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Login(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService MachineQuote", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.MachineQuote(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService MarkClaudeDirectory", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.MarkClaudeDirectory(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2306,9 +6025,38 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var invoiceId string
 
-		httpRes, err := apiClient.DefaultAPI.MarkFailed(context.Background(), invoiceId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.MarkFailed(context.Background(), invoiceId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService MarkFunds", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.MarkFunds(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService MarkKyc", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.MarkKyc(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2319,9 +6067,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var invoiceId string
 
-		httpRes, err := apiClient.DefaultAPI.MarkPaid(context.Background(), invoiceId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.MarkPaid(context.Background(), invoiceId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService MarkSocialContactsSynced", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.MarkSocialContactsSynced(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2330,9 +6091,474 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.MarkZombieTasks(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.MarkZombieTasks(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService MarketplaceMaterialized", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.MarketplaceMaterialized(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService MarketplacePending", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.MarketplacePending(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService McpToken", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var slug string
+
+		resp, httpRes, err := apiClient.DefaultAPI.McpToken(context.Background(), slug).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Me", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Me(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Media", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var file string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Media(context.Background(), file).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Meeting", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Meeting(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Meeting1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Meeting1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Members", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Members(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService MfaChallenge", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.MfaChallenge(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService MfaConfirmEnroll", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.MfaConfirmEnroll(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService MfaDisable", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.MfaDisable(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService MfaEnroll", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.MfaEnroll(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService MfaStatus", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.MfaStatus(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Mie", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Mie(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Mine", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Mine(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Mine1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Mine1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Mint", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Mint(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Models", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Models(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService MyByocTrial", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.MyByocTrial(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService NewThread", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.NewThread(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService NextSocialSlots", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.NextSocialSlots(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService OfferByocTrial", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.OfferByocTrial(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Options", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Options(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService OrgMessageOrganizations", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.OrgMessageOrganizations(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService OrgMessageThread", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.OrgMessageThread(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService OrgMessageThreads", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.OrgMessageThreads(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService OrgMessagesUnread", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.OrgMessagesUnread(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Packs", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Packs(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Patch", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var collection string
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Patch(context.Background(), collection, id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService PauseAgenticSchedule", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var name string
+
+		resp, httpRes, err := apiClient.DefaultAPI.PauseAgenticSchedule(context.Background(), name).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Pdf", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		httpRes, err := apiClient.DefaultAPI.Pdf(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService PipelineDraftDelete", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.PipelineDraftDelete(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService PipelineDraftGet", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.PipelineDraftGet(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService PipelineDraftPut", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.PipelineDraftPut(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Portafoglio", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Portafoglio(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Post", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Post(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Post1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Post1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2343,9 +6569,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var providerKey string
 
-		httpRes, err := apiClient.DefaultAPI.ProbeAdapter(context.Background(), providerKey).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ProbeAdapter(context.Background(), providerKey).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2354,9 +6581,116 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ProcessYamlExtensions(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ProcessYamlExtensions(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ProfileVersions", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.ProfileVersions(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService PromoteByocTrial", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.PromoteByocTrial(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Provision", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Provision(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ProvisionStatus", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.ProvisionStatus(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ProxyHealth", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ProxyHealth(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Publish", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Publish(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Publish1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var slug string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Publish1(context.Background(), slug).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService PublishDataset", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.PublishDataset(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2365,9 +6699,62 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.PublishModel(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.PublishModel(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService PublishSocialPostNow", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.PublishSocialPostNow(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService PutDraft", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var slug string
+
+		resp, httpRes, err := apiClient.DefaultAPI.PutDraft(context.Background(), slug).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService PutTourState", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.PutTourState(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Query", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Query(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2378,9 +6765,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var taskId string
 
-		httpRes, err := apiClient.DefaultAPI.QueryDatasetByTask(context.Background(), taskId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.QueryDatasetByTask(context.Background(), taskId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2391,9 +6779,84 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var country string
 
-		httpRes, err := apiClient.DefaultAPI.QueryImages(context.Background(), country).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.QueryImages(context.Background(), country).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RagQuery", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.RagQuery(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RagQuery1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.RagQuery1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RagStatus", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.RagStatus(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RagStatus1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.RagStatus1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Reactivate", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Reactivate(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Reconcile", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Reconcile(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2402,9 +6865,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.RefreshOrganizationsBillingStatus(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.RefreshOrganizationsBillingStatus(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2415,9 +6879,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.Refund(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Refund(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Register", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Register(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2426,9 +6903,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.RegisterPlugin(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.RegisterPlugin(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2437,9 +6915,62 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.RegisterPythonExtension(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.RegisterPythonExtension(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RegisterRemote", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.RegisterRemote(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RegisterRemote1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.RegisterRemote1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RegistraEventi", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.RegistraEventi(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RejectAccessRequest", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.RejectAccessRequest(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2450,9 +6981,64 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.RejectBundle(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.RejectBundle(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RejectRefundRequest", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.RejectRefundRequest(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ReleaseEvent", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var eventId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.ReleaseEvent(context.Background(), eventId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Reload", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var tenantId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Reload(context.Background(), tenantId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ReloadChat", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ReloadChat(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2461,9 +7047,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ReloadPipelines(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ReloadPipelines(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ReloadPipelines1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ReloadPipelines1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2472,9 +7071,38 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ReloadPlugins(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ReloadPlugins(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Remove", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Remove(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Remove1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Remove1(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2486,9 +7114,50 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var projectId string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.RemoveJobFromProject(context.Background(), projectId, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.RemoveJobFromProject(context.Background(), projectId, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ReplyOrgMessage", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.ReplyOrgMessage(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ReplySocialInteraction", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.ReplySocialInteraction(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Report", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Report(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2499,9 +7168,34 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var providerKey string
 
-		httpRes, err := apiClient.DefaultAPI.ReportHealth(context.Background(), providerKey).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ReportHealth(context.Background(), providerKey).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RequestAccess", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.RequestAccess(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RequestLink", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.RequestLink(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2510,9 +7204,331 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.RescheduleEvents(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.RescheduleEvents(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ResendUserInvite", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.ResendUserInvite(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ResetMfa", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.ResetMfa(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ResetPassword", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ResetPassword(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Resolve", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Resolve(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ResolveBranding", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ResolveBranding(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ResolveCaptchaNotification", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.ResolveCaptchaNotification(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ResolveCaptchaNotification1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.ResolveCaptchaNotification1(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ResolveMarketplaceRecipe", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ResolveMarketplaceRecipe(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ResolveOrganization", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ResolveOrganization(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ResolveReferralCode", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var code string
+
+		resp, httpRes, err := apiClient.DefaultAPI.ResolveReferralCode(context.Background(), code).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Result", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var credentialId int32
+		var executionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Result(context.Background(), credentialId, executionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ResumeAgenticSchedule", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var name string
+
+		resp, httpRes, err := apiClient.DefaultAPI.ResumeAgenticSchedule(context.Background(), name).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RevocaLicenzaOrganizzazione", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var orgId int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.RevocaLicenzaOrganizzazione(context.Background(), orgId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RevocaNodoOrganizzazione", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var orgId int32
+		var node string
+
+		resp, httpRes, err := apiClient.DefaultAPI.RevocaNodoOrganizzazione(context.Background(), orgId, node).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Revoke", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Revoke(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Revoke1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Revoke1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RevokeJoinKey", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.RevokeJoinKey(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RevokeNode", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+		var node string
+
+		resp, httpRes, err := apiClient.DefaultAPI.RevokeNode(context.Background(), id, node).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RevokedTenants", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.RevokedTenants(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RiattivaLicenzaOrganizzazione", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var orgId int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.RiattivaLicenzaOrganizzazione(context.Background(), orgId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Riavvia", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Riavvia(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Richiedi", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Richiedi(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Riporta", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Riporta(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Roles", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Roles(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2521,9 +7537,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.Rollup(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Rollup(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RotateSecret", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.RotateSecret(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2532,9 +7563,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.RunCharges(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.RunCharges(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RunDemo", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var profileName string
+
+		resp, httpRes, err := apiClient.DefaultAPI.RunDemo(context.Background(), profileName).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2543,9 +7589,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.RunHealthCheck(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.RunHealthCheck(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2554,9 +7601,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.RunOrchestrationCharges(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.RunOrchestrationCharges(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2565,9 +7613,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.RunPayouts(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.RunPayouts(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2576,9 +7625,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.RunProviderEndpointCharges(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.RunProviderEndpointCharges(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2587,9 +7637,88 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.RunRevenueShare(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.RunRevenueShare(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RunnerToken", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var eid string
+
+		resp, httpRes, err := apiClient.DefaultAPI.RunnerToken(context.Background(), eid).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RunpodInferenceStatus", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var jobId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.RunpodInferenceStatus(context.Background(), jobId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RunpodPrepareStatus", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var jobId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.RunpodPrepareStatus(context.Background(), jobId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Runtime", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Runtime(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService RuntimeList", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.RuntimeList(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Save", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Save(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2598,9 +7727,59 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.SaveGeneratedPipeline(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.SaveGeneratedPipeline(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SaveGeneratedPipeline1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.SaveGeneratedPipeline1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ScanSweep", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ScanSweep(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Scarica", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var token string
+
+		httpRes, err := apiClient.DefaultAPI.Scarica(context.Background(), token).Execute()
+
+		require.Nil(t, err)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ScheduleAgentic", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ScheduleAgentic(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2611,9 +7790,118 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var country string
 
-		httpRes, err := apiClient.DefaultAPI.ScheduleJob(context.Background(), country).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ScheduleJob(context.Background(), country).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ScheduleOrgMessageMeeting", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.ScheduleOrgMessageMeeting(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SecurityCheckPythonTransform", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.SecurityCheckPythonTransform(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SecurityCheckPythonTransform1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.SecurityCheckPythonTransform1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SelectorCacheGet", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		httpRes, err := apiClient.DefaultAPI.SelectorCacheGet(context.Background()).Execute()
+
+		require.Nil(t, err)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SelectorCacheGet1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		httpRes, err := apiClient.DefaultAPI.SelectorCacheGet1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SelectorCachePut", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.SelectorCachePut(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SelectorCachePut1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.SelectorCachePut1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Send", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Send(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Serve", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Serve(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2622,9 +7910,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ServeDemoApp(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ServeDemoApp(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ServeLogo", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var orgId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.ServeLogo(context.Background(), orgId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2635,9 +7938,96 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var filename string
 
-		httpRes, err := apiClient.DefaultAPI.ServeStaticFile(context.Background(), filename).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ServeStaticFile(context.Background(), filename).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SetAgenticProfileLink", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var agentId int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.SetAgenticProfileLink(context.Background(), agentId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SetEndCustomer", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var projectId int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.SetEndCustomer(context.Background(), projectId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SetHfRepoVisibility", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var type_ string
+		var owner string
+		var repo string
+
+		resp, httpRes, err := apiClient.DefaultAPI.SetHfRepoVisibility(context.Background(), type_, owner, repo).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SetManagingAgency", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.SetManagingAgency(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SetMcpProEnabled", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.SetMcpProEnabled(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SetOrgConnectAccount", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.SetOrgConnectAccount(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2648,9 +8038,62 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var projectId string
 
-		httpRes, err := apiClient.DefaultAPI.SetProjectSchedule(context.Background(), projectId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.SetProjectSchedule(context.Background(), projectId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SetTenantServiceMode", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.SetTenantServiceMode(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Sign", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Sign(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SocialLeadAds", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.SocialLeadAds(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SocialMediaUploadUrl", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.SocialMediaUploadUrl(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2659,9 +8102,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.Start(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Start(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Start1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Start1(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2670,9 +8128,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.StartExportAll(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StartExportAll(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2683,9 +8142,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var organizationId string
 
-		httpRes, err := apiClient.DefaultAPI.StartExportOrganization(context.Background(), organizationId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StartExportOrganization(context.Background(), organizationId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2696,9 +8156,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var organizationId string
 
-		httpRes, err := apiClient.DefaultAPI.StartExportOrganizationWithOptions(context.Background(), organizationId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StartExportOrganizationWithOptions(context.Background(), organizationId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2709,9 +8170,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var projectId string
 
-		httpRes, err := apiClient.DefaultAPI.StartExportProject(context.Background(), projectId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StartExportProject(context.Background(), projectId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2720,9 +8182,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.StartImportAll(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StartImportAll(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2731,9 +8194,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.StartImportAllWithOptions(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StartImportAllWithOptions(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2744,9 +8208,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var organizationId string
 
-		httpRes, err := apiClient.DefaultAPI.StartImportOrganization(context.Background(), organizationId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StartImportOrganization(context.Background(), organizationId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2757,9 +8222,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var organizationId string
 
-		httpRes, err := apiClient.DefaultAPI.StartImportOrganizationWithOptions(context.Background(), organizationId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StartImportOrganizationWithOptions(context.Background(), organizationId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2770,9 +8236,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var projectId string
 
-		httpRes, err := apiClient.DefaultAPI.StartImportProject(context.Background(), projectId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StartImportProject(context.Background(), projectId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2783,9 +8250,58 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var projectId string
 
-		httpRes, err := apiClient.DefaultAPI.StartImportProjectWithOptions(context.Background(), projectId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StartImportProjectWithOptions(context.Background(), projectId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService StartInference", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.StartInference(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService StartRunpodInference", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.StartRunpodInference(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService StartRunpodPrepare", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.StartRunpodPrepare(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService StartSocialOAuth", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.StartSocialOAuth(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2798,9 +8314,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var jobId string
 		var taskId string
 
-		httpRes, err := apiClient.DefaultAPI.StartTask(context.Background(), projectId, jobId, taskId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StartTask(context.Background(), projectId, jobId, taskId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2811,9 +8328,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var provider string
 
-		httpRes, err := apiClient.DefaultAPI.StartTraining(context.Background(), provider).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StartTraining(context.Background(), provider).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Stats", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Stats(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2824,9 +8354,50 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var eid string
 
-		httpRes, err := apiClient.DefaultAPI.Status(context.Background(), eid).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Status(context.Background(), eid).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Status1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var credentialId int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Status1(context.Background(), credentialId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Status2", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Status2(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Stop", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var executionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Stop(context.Background(), executionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2838,9 +8409,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var projectId string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.StopJob(context.Background(), projectId, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StopJob(context.Background(), projectId, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2853,7 +8425,69 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var jobId string
 		var taskId string
 
-		httpRes, err := apiClient.DefaultAPI.StopTask(context.Background(), projectId, jobId, taskId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.StopTask(context.Background(), projectId, jobId, taskId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Storage", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Storage(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService StorageRoutes", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.StorageRoutes(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService StrumentiConsentiti", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.StrumentiConsentiti(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Submit", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Submit(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SubmitAnswer", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		httpRes, err := apiClient.DefaultAPI.SubmitAnswer(context.Background(), id).Execute()
 
 		require.Nil(t, err)
 		assert.Equal(t, 200, httpRes.StatusCode)
@@ -2864,9 +8498,62 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.SuggestStages(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.SuggestStages(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SuggestStages1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.SuggestStages1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Summary", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Summary(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SyncPlanToStripe", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.SyncPlanToStripe(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService SyncSocialPost", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.SyncSocialPost(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2875,9 +8562,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.Test(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Test(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2886,9 +8574,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.Test1(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Test1(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2897,9 +8586,193 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.TestCloudCredential(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.TestCloudCredential(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService TestSocialAutomation", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.TestSocialAutomation(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService TestSocialConnection", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.TestSocialConnection(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Thread", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Thread(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Thread1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Thread1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Threads", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Threads(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Timeseries", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Timeseries(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Token", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Token(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Token1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Token1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService TopEntities", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.TopEntities(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Transfer", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var slug string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Transfer(context.Background(), slug).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Triage", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Triage(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Trigger", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Trigger(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Unassign", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var projectId int64
+		var userId int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Unassign(context.Background(), projectId, userId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UnassignUserFromOrganization", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.UnassignUserFromOrganization(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2908,12 +8781,97 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Update(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Update1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Update1(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Update2", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Update2(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Update3", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Update3(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Update4", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
 		var table string
 		var id string
 
-		httpRes, err := apiClient.DefaultAPI.Update(context.Background(), table, id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Update4(context.Background(), table, id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Update5", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.Update5(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Update6", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Update6(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2924,9 +8882,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var providerKey string
 
-		httpRes, err := apiClient.DefaultAPI.UpdateAdapter(context.Background(), providerKey).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateAdapter(context.Background(), providerKey).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2938,9 +8897,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var categoryId string
 		var agentId string
 
-		httpRes, err := apiClient.DefaultAPI.UpdateAgent(context.Background(), categoryId, agentId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateAgent(context.Background(), categoryId, agentId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2951,9 +8911,50 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var agentId string
 
-		httpRes, err := apiClient.DefaultAPI.UpdateAgentPythonExtensions(context.Background(), agentId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateAgentPythonExtensions(context.Background(), agentId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateAnalyticsReport", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateAnalyticsReport(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateAssistantSettings", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateAssistantSettings(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateBilling", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateBilling(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2964,9 +8965,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int32
 
-		httpRes, err := apiClient.DefaultAPI.UpdateBillingPlan(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateBillingPlan(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateByocSoftPreferences", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateByocSoftPreferences(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2977,9 +8993,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var categoryId string
 
-		httpRes, err := apiClient.DefaultAPI.UpdateCategory(context.Background(), categoryId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateCategory(context.Background(), categoryId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -2990,9 +9007,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var credentialId string
 
-		httpRes, err := apiClient.DefaultAPI.UpdateCloudCredential(context.Background(), credentialId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateCloudCredential(context.Background(), credentialId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3003,9 +9021,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var datasetId string
 
-		httpRes, err := apiClient.DefaultAPI.UpdateDataset(context.Background(), datasetId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateDataset(context.Background(), datasetId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3016,9 +9035,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.UpdateInstallation(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateInstallation(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3030,9 +9050,52 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var projectId string
 		var jobId string
 
-		httpRes, err := apiClient.DefaultAPI.UpdateJob(context.Background(), projectId, jobId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateJob(context.Background(), projectId, jobId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateJobById", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var jobId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateJobById(context.Background(), jobId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateMcpServer", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int32
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateMcpServer(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateMember", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateMember(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3043,9 +9106,38 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id string
 
-		httpRes, err := apiClient.DefaultAPI.UpdateOrganization(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateOrganization(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateOrganizationBranding", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateOrganizationBranding(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateOrganizationPricing", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateOrganizationPricing(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3056,9 +9148,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int32
 
-		httpRes, err := apiClient.DefaultAPI.UpdateProfile(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateProfile(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3069,9 +9162,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var projectId string
 
-		httpRes, err := apiClient.DefaultAPI.UpdateProject(context.Background(), projectId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateProject(context.Background(), projectId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3082,9 +9176,94 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var extensionId string
 
-		httpRes, err := apiClient.DefaultAPI.UpdatePythonExtension(context.Background(), extensionId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdatePythonExtension(context.Background(), extensionId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateRound", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateRound(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateSocialAutomation", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateSocialAutomation(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateSocialChatbot", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateSocialChatbot(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateSocialConnection", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateSocialConnection(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateSocialInteraction", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateSocialInteraction(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateSocialPost", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateSocialPost(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3097,9 +9276,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 		var jobId string
 		var taskId string
 
-		httpRes, err := apiClient.DefaultAPI.UpdateTask(context.Background(), projectId, jobId, taskId).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateTask(context.Background(), projectId, jobId, taskId).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UpdateUserInvite", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateUserInvite(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3110,9 +9304,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var id int64
 
-		httpRes, err := apiClient.DefaultAPI.UpdateVersion(context.Background(), id).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UpdateVersion(context.Background(), id).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Upload", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Upload(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3123,9 +9330,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var country string
 
-		httpRes, err := apiClient.DefaultAPI.UploadCsv(context.Background(), country).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UploadCsv(context.Background(), country).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3136,9 +9344,10 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		var pipelineName string
 
-		httpRes, err := apiClient.DefaultAPI.UploadDataset(context.Background(), pipelineName).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UploadDataset(context.Background(), pipelineName).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3147,11 +9356,12 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		var provider string
+		var pipelineName string
 
-		httpRes, err := apiClient.DefaultAPI.UploadDataset1(context.Background(), provider).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UploadDataset1(context.Background(), pipelineName).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3160,9 +9370,12 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.UploadDataset2(context.Background()).Execute()
+		var provider string
+
+		resp, httpRes, err := apiClient.DefaultAPI.UploadDataset2(context.Background(), provider).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3171,9 +9384,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.UploadDatasetFile(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UploadDatasetFile(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UploadDatasetJson", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.UploadDatasetJson(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3182,9 +9408,24 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.UploadFile(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UploadFile(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService UploadLogo", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id string
+
+		resp, httpRes, err := apiClient.DefaultAPI.UploadLogo(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3193,9 +9434,84 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.UploadPlugin(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.UploadPlugin(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Upsert", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Upsert(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Upsert1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Upsert1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Upsert2", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var slug string
+
+		resp, httpRes, err := apiClient.DefaultAPI.Upsert2(context.Background(), slug).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Usage", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Usage(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Usage1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Usage1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Usage2", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.Usage2(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3204,9 +9520,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.Validate(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.Validate(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ValidateHetznerToken", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ValidateHetznerToken(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3215,9 +9544,168 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.ValidatePythonExtension(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.ValidatePythonExtension(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ValidatePythonTransform", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ValidatePythonTransform(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService ValidatePythonTransform1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.ValidatePythonTransform1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService VmSizes", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.VmSizes(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WaitForExecution", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var projectId string
+		var jobId string
+		var executionId string
+
+		resp, httpRes, err := apiClient.DefaultAPI.WaitForExecution(context.Background(), projectId, jobId, executionId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WebSearch", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WebSearch(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WebSearch1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WebSearch1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService Withdraw", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.Withdraw(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WithdrawByocTrial", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var id int64
+
+		resp, httpRes, err := apiClient.DefaultAPI.WithdrawByocTrial(context.Background(), id).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardConsolidateSelectors", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardConsolidateSelectors(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardConsolidateSelectors1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardConsolidateSelectors1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardIframeProxy", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var sessionId string
+		var path string
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardIframeProxy(context.Background(), sessionId, path).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardIframeProxy1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var sessionId string
+		var path string
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardIframeProxy1(context.Background(), sessionId, path).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3226,9 +9714,46 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.WizardInferActions(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.WizardInferActions(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardInferActions1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardInferActions1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardInferBodySelector", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardInferBodySelector(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardInferBodySelector1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardInferBodySelector1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3237,9 +9762,46 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.WizardInferFields(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.WizardInferFields(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardInferFields1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardInferFields1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardInferOddsStructure", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardInferOddsStructure(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardInferOddsStructure1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardInferOddsStructure1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3248,9 +9810,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.WizardInferSegment(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.WizardInferSegment(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardInferSegment1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardInferSegment1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3259,9 +9834,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.WizardInferSelector(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.WizardInferSelector(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardInferSelector1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardInferSelector1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3277,13 +9865,62 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 	})
 
+	t.Run("Test DefaultAPIService WizardProxy1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardProxy1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardRelaxSelectors", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardRelaxSelectors(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardRelaxSelectors1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardRelaxSelectors1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 	t.Run("Test DefaultAPIService WizardSuggestFieldNames", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.WizardSuggestFieldNames(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.WizardSuggestFieldNames(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardSuggestFieldNames1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardSuggestFieldNames1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})
@@ -3292,9 +9929,22 @@ func Test_webrobot_DefaultAPIService(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
-		httpRes, err := apiClient.DefaultAPI.WizardValidate(context.Background()).Execute()
+		resp, httpRes, err := apiClient.DefaultAPI.WizardValidate(context.Background()).Execute()
 
 		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test DefaultAPIService WizardValidate1", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.DefaultAPI.WizardValidate1(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
 		assert.Equal(t, 200, httpRes.StatusCode)
 
 	})

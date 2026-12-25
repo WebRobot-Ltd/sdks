@@ -12,9 +12,11 @@ Name | Type | Description | Notes
 **api_key** | **str** |  | [optional] 
 **api_secret** | **str** |  | [optional] 
 **organization_id** | **str** |  | [optional] 
+**end_customer_id** | **str** |  | [optional] 
 **project_id** | **str** |  | [optional] 
 **region** | **str** |  | [optional] 
 **endpoint** | **str** |  | [optional] 
+**model** | **str** |  | [optional] 
 **access_key_id** | **str** |  | [optional] 
 **secret_access_key** | **str** |  | [optional] 
 **session_token** | **str** |  | [optional] 
@@ -62,6 +64,7 @@ Name | Type | Description | Notes
 **google_search_engine_id** | **str** |  | [optional] 
 **bing_search_api_key** | **str** |  | [optional] 
 **enabled** | **bool** |  | [optional] 
+**provider_enum** | **str** |  | [optional] 
 
 ## Example
 

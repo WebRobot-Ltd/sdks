@@ -22,9 +22,11 @@ Name | Type | Description | Notes
 **pyspark_code** | **string** |  | [optional]
 **python_extensions** | **string** |  | [optional]
 **stack_type** | **string** |  | [optional]
+**organization_id** | **string** |  | [optional]
 **generated_at** | **\DateTime** |  | [optional]
 **tool_ids** | **string[]** |  | [optional]
 **created_at** | **\DateTime** |  | [optional]
 **updated_at** | **\DateTime** |  | [optional]
+**pipeline_yaml** | **string** |  | [optional]
 
 [[Back to Model list]](../../README.md#models) [[Back to API list]](../../README.md#endpoints) [[Back to README]](../../README.md)

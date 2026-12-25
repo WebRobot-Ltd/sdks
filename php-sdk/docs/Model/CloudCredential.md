@@ -11,9 +11,11 @@ Name | Type | Description | Notes
 **api_key** | **string** |  | [optional]
 **api_secret** | **string** |  | [optional]
 **organization_id** | **string** |  | [optional]
+**end_customer_id** | **string** |  | [optional]
 **project_id** | **string** |  | [optional]
 **region** | **string** |  | [optional]
 **endpoint** | **string** |  | [optional]
+**model** | **string** |  | [optional]
 **access_key_id** | **string** |  | [optional]
 **secret_access_key** | **string** |  | [optional]
 **session_token** | **string** |  | [optional]
@@ -61,5 +63,6 @@ Name | Type | Description | Notes
 **google_search_engine_id** | **string** |  | [optional]
 **bing_search_api_key** | **string** |  | [optional]
 **enabled** | **bool** |  | [optional]
+**provider_enum** | **string** |  | [optional]
 
 [[Back to Model list]](../../README.md#models) [[Back to API list]](../../README.md#endpoints) [[Back to README]](../../README.md)

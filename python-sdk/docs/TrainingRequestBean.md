@@ -5,6 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**name** | **str** |  | [optional] 
 **model** | **str** |  | [optional] 
 **training_file** | **str** |  | [optional] 
 **validation_file** | **str** |  | [optional] 
