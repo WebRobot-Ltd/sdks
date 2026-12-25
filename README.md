@@ -1,11 +1,11 @@
 # WebRobot SDKs
 
 Official clients for the [WebRobot](https://www.webrobot.eu) API, generated from its
-[API description](https://api.webrobot.eu/api/openapi.json). Current version: **2.0.0**.
+[API description](https://api.webrobot.eu/api/openapi.json). Current version: **2.0.1**.
 
 | Language | Folder | Install |
 | --- | --- | --- |
-| Python 3.9+ | [python-sdk](python-sdk/README.md) | `pip install git+https://github.com/WebRobot-Ltd/webrobot-python-sdk` |
+| Python 3.10+ | [python-sdk](python-sdk/README.md) | `pip install git+https://github.com/WebRobot-Ltd/webrobot-python-sdk` |
 | TypeScript, Node.js 18+ | [typescript-sdk](typescript-sdk/README.md) | `npm install github:WebRobot-Ltd/webrobot-nodejs-sdk` |
 | PHP 8.1+ | [php-sdk](php-sdk/README.md) | from this repository, see its README |
 | Go | [go-sdk](go-sdk/README.md) | `go get github.com/WebRobot-Ltd/sdks/go-sdk@master` |

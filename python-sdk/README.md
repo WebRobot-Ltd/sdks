@@ -8,7 +8,7 @@ The official client for the [WebRobot](https://www.webrobot.eu) API.
 pip install git+https://github.com/WebRobot-Ltd/webrobot-python-sdk
 ```
 
-Python 3.9 or later.
+Python 3.10 or later.
 
 ## Your API key
 

@@ -1,6 +1,6 @@
 {
     "name": "webrobot/sdk",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "description": "Spark-native ETL platform — agentic pipelines, data products, demo sandbox.",
     "keywords": [
         "openapitools",
@@ -24,11 +24,11 @@
         "ext-curl": "*",
         "ext-json": "*",
         "ext-mbstring": "*",
-        "guzzlehttp/guzzle": "^7.3",
-        "guzzlehttp/psr7": "^1.7 || ^2.0"
+        "guzzlehttp/guzzle": "^7.15.2",
+        "guzzlehttp/psr7": "^2.12.3"
     },
     "require-dev": {
-        "phpunit/phpunit": "^8.0 || ^9.0",
+        "phpunit/phpunit": "^9.6.33",
         "friendsofphp/php-cs-fixer": "^3.5"
     },
     "autoload": {

@@ -22,6 +22,7 @@ generate python           python-sdk     webrobot-python-sdk "packageName=webrob
 generate typescript-fetch typescript-sdk webrobot-nodejs-sdk "npmName=@webrobot/sdk,npmVersion=$VERSION,supportsES6=true"
 generate php              php-sdk        sdks                "composerPackageName=webrobot/sdk,invokerPackage=WebRobot,artifactVersion=$VERSION"
 generate go               go-sdk         sdks/go-sdk         "packageName=webrobot,packageVersion=$VERSION"
+python3 raise-minimums.py .   # no dependency with known vulnerabilities
 python3 write-readmes.py .
 
 echo "Next: WEBROBOT_API_KEY=... python3 test-python-sdk.py, then copy python-sdk and typescript-sdk to their own repositories."

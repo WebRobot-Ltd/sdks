@@ -25,7 +25,7 @@ T['python-sdk']=("Python","""```bash
 pip install git+https://github.com/WebRobot-Ltd/webrobot-python-sdk
 ```
 
-Python 3.9 or later.
+Python 3.10 or later.
 ""","""```python
 import os
 import webrobot
