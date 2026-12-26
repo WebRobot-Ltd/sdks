@@ -20,11 +20,13 @@ def edit(name, *changes):
 
 # urllib3 without known vulnerabilities needs Python 3.10
 edit("python-sdk/requirements.txt", (r"urllib3 >= [\d.]+", "urllib3 >= 2.8.0"), (r"pydantic >= [\d.]+", "pydantic >= 2.4.0"))
-edit("python-sdk/test-requirements.txt", (r"pytest >= [\d.]+", "pytest >= 9.0.3"))
+edit("python-sdk/test-requirements.txt", (r"pytest >= [\d.]+", "pytest >= 9.0.3"),
+     (r"tox >= [\d.]+\n", ""))   # nothing uses tox, and on Python 3.10 it brings a vulnerable filelock
 edit("python-sdk/setup.py", (r"urllib3 >= [\d.]+", "urllib3 >= 2.8.0"), (r"pydantic >= [\d.]+", "pydantic >= 2.4.0"),
      (r'PYTHON_REQUIRES = ">= [\d.]+"', 'PYTHON_REQUIRES = ">= 3.10"'))
 edit("python-sdk/pyproject.toml", (r"urllib3 \(>=[\d.]+", "urllib3 (>=2.8.0"), (r"pydantic \(>=[\d.]+", "pydantic (>=2.4.0"),
-     (r'requires-python = ">=[\d.]+"', 'requires-python = ">=3.10"'), (r'pytest = ">= [\d.]+"', 'pytest = ">= 9.0.3"'))
+     (r'requires-python = ">=[\d.]+"', 'requires-python = ">=3.10"'), (r'pytest = ">= [\d.]+"', 'pytest = ">= 9.0.3"'),
+     (r'tox = ">= [\d.]+"\n', ""))
 edit("php-sdk/composer.json", (r'"guzzlehttp/guzzle": "[^"]+"', '"guzzlehttp/guzzle": "^7.15.2"'),
      (r'"guzzlehttp/psr7": "[^"]+"', '"guzzlehttp/psr7": "^2.12.3"'), (r'"phpunit/phpunit": "[^"]+"', '"phpunit/phpunit": "^9.6.33"'))
 # the Go client uses the standard library only, yet the generator lists checksums of old modules
